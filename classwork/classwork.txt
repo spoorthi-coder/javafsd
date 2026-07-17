@@ -1,0 +1,300 @@
+control flow statements:
+if else:(2 conditionals)
+nested ifelse:condition inside the condition
+switch:multiple condition
+
+if-else-if:multiple condition
+
+1)example of if-else:
+if(age>=18){
+
+ system.out.println("eligible");
+}
+else{
+system.out.println("not eligible");
+}
+2)nested if else example:
+if(marks>=40){
+if(marks>=90){
+ system.out.println("distintion");
+}
+else{
+ system.out.println("pass
+");
+}
+else{
+system.out.println("fail");
+}
+
+switch(days){
+case1:system.out.println("monday");break;
+case2:system.out.println("tuesday");break;
+case3:system.out.println("wednesday");break;
+case4:system.out.println("thrusday");break;
+case5:system.out.println("friday");break;
+case6:system.out.println("saturday");break;
+case7:system.out.println("sunday");break;
+default:system.out.println("day not found");
+}
+4)if-else-if:
+if(marks>=90){
+system.out.println("a");
+Arrays:
+elements of same data types
+scanner sc=new scanner(system.in);
+declaration//int [] arr=new int[90];
+initialization//for(int=0;i<90;i++){
+                  arr[i]=sc.nextInt();
+                     }
+it trys to access the indices out of all sizes,it throws indexoutofboundexception
+matrix:
+	0	1	2
+0	23	4	5
+1	45	5	8
+2D ARRAY:
+(which has rows and columns)
+int[][] mat=new int[n][n]
+mat[0][0]
+   row col
+for (int i=0;i<n;i++){
+  for(int j=0;j<n;j++){
+     system.out.print(mat[i][j]+" ");
+}}
+system.out.println():
+string:
+string sen="this is cs-alpha";//16
+string is a immutable(cannot be changed once created)
+string cs="alpha";
+cs.length;//5
+length();length of string
+string Nsen=sen.substring(0,4);
+system.out.print(sen);
+split:string[]words=sen.split(" ");
+trim();->remove leading/trimimg spaces
+string builder&string buffer:(mutable)
+string str="mru";
+stringbuilder sb=new stringbuilder(str);
+sb.append("-soe-2");//mru-soe-2
+string nstrg
+searching:
+linear search
+binary search
+arr:[3,2,10,5,4,6] //flg==-1;
+if(arr[i]==10){
+/flg=1;
+break;
+}
+if(flg==-1){
+}
+else{/nf
+    /f
+}
+anagrams:take two strings that two strings have to be same
+Anagrams:
+int[] fq1=new int[26];
+for (int i=0;i<s1.length();i++){parameterized constructor
+    fq1(s1.charAt(i)-97)+=1;
+}
+for (int i=0;i<s2.length();i++){
+    fq1(s2.charAt(i)-97)+=1;
+}
+Boolean check anagram (int[] fq1;int[] fq2){
+ for(int 1=0;i(fq1.length;i++){
+if(fq1[i]!=fq2[i]{
+     return false;
+}
+}
+return true;
+}
+}
+
+class&objects:
+class is a blueprint for creating an objects.
+object is a instance of a class and it stores some data and occupies some memory.
+key words:key words are nothing but reserved words in the java.
+Donot use keywords as your variable names.
+the use of "This" keyword:
+This (self-reference):it distinguishes the instance variables and parameters
+you can call from one constructor from the another constructoris called constructor chaining.
+you can pass current object as a parameter.
+Constructor Types:
+Default constructor:it is executed when ever a new object is created.
+    automatically executes when a new objects is created.
+    no passing of variables or parameters.
+parameterized constructor: a constructor in which a parameter are passed.
+     parameterized constructor are executed only when you call them explicitly.
+constrouctor overloading:
+ multiple same constrouctors but with different parameters.
+Instance variables&Static variables:
+ instance variables:it belongs to each objects individually and each object has it's own copy ( memory address)
+ static variables:it belongs to class it self and in static variables it share  same copy ( memory address)
+
+rules:
+static method cannot access instance variables directely because they don't belong to any objects.
+Instance methods can access static variables because the memory is  being shared everywhere.
+"This keyword" cannot be used in the main method.
+
+
+Access modifiers:
+
+                 same class       same package       same sub-class       any where globally
+
+
+public            yes               yes                 yes                 yes
+
+
+
+
+private           yes               no                  no                  no
+ 
+
+protected         yes               yes                 no                  no
+
+
+
+default           yes               yes                 yes                 no
+
+Main objectives of oops:
+Encapsulation
+Abstraction
+Polymorphism
+Inheritance
+
+Encapsulation: we can bundle the data and methods into a single unit.
+Here in encapsulation we can always make feel private.
+we can provide public methods to access the data like getter/setter methods.
+in encapsulation you are adding extra layer of validation logging or business logic when values are accessed or changed.
+ '
+2.Inheritance:inherits the properties from parent class to child class.
+
+## Module 1: Inhertiance Types (The "Family Tree")
+## Concept Overview
+Inheritance creates an **"IS-A"** relationship. It promotes **code resuability** and establishes **hierarchical relationships**.
+
+ ## 1. Single Inheritance (parent + child)
+-**Definition:** One subclass inherits from one superclasss.
+-**Indusrty Analogy:** **BAsic Employee-> Developer** (Every developer Is an employee).
+
+
+java
+
+class Employee {
+    string name;
+    double baseSalary;
+ void work() {
+   System.out.println(name + "is working");
+}
+}
+class Developer extends Employee {
+	string programmingLanguage;
+	
+
+	void writeCode() {
+	     System.out.println(name + " is writing " + programmingLanguage + "code");
+   }
+}
+
+;
+    void activat
+
+56o
+### 3. Hierarchical Inheritance (parent -> multiple children)
+definition: multiple subclass inherit from the same parent.
+Industry Analogy: **parent ->
+
+Polymorphism in Java is used to perform a single action in different ways, allowing you to write flexible, reusable, and maintainable code. It enables you to define one consistent interface or method name while letting the underlying behavior change based on context or the type of object executing it.
+ 
+
+15/07
+problem:u have to create an array of size 5 and u have to access the 6th element from the array but it shows some error because the size is de
+collections -dynamic sizing
+ArrayList<String> is called wraper class
+BAD : array with fixed size
+private product[] items = new Product[10];//Max 10 items only!
+
+
+Good: ArrayList with dynamic size
+private List<product> items = new ArrayList<>(); //unlimited items!
+
+
+public void addProduct(Product Product) {
+    items.add(product);//always works, no size limit !
+
+  }
+}
+
+2.ADDING ELEMENTS
+students.add("alice");
+students.add("bod");
+students.add("charlie");
+students.add(diana");
+students.add("alice");
+system.out.println("Students
+
+//adding at specific position
+student.add(1,"Eve"); //Insert at index 1
+System.out.println("After insertion:"+students); //[alice,Eve,bob,charcile,diana]
+
+//3.accessing elemnts 
+string first = students.get(0); //alice
+string third = students.get(2); //bob
+system.out.println("first:" +first+,"third:" +third)
+
+//removing elements
+students.remove(1);//Remove Eve (by index)
+student.remove("bob");//remove bob (by object)
+  
+//remove all elements matching a condition 
+students.removeIf(name -> name.startsWith("F");
+
+//checking contents
+Boolean hasalice = students.content("alice") //true
+Boolean hasalice = students.content("bob") //flase
+
+//index of a particular element
+int index = students.indexOf("Charlie"); //1
+
+//size and capacity
+int size = students.size();
+Boolean empty = students.isEmpty(); //flase
+
+//ITERATION -Multiple ways
+System.out.println("\n--- For-each loop (modern) ---");
+for(string student : students) {
+   system.out.println("student:" + student):
+}
+ 
+//ITERATOR (professional) 
+iterator<string> iterator = students.iterator();
+ while (iterator.hasNext()) {
+    string student = iterator.next();
+    System.out.println("student:" + student);
+}
+
+// Lambda foreach(-> indicates or u can consider as lambda fuction)
+
+//clearing the list
+students.clear();
+System.out.println("After clear:" +students);
+System.ou.println("Is Empty? + students.isEmpty());
+}
+ 
+assigement :course registration system
+1.course code,course name .course cerdits./
+2. course registration system enables to add any new course,remove course,display all the course and fined course calculating the  total ceridts.
+
+
+### concept Explanation
+-"HashMap" = Stores data as "Key-Value pairs"
+-"Key" = unique identifier (like a primary key in database)
+-"Value" = The actual data
+-"0(1) lookups" = Instant access by Key (extremely fast!)
+
+### Industry Analogy" "Dictionary or Phone Book"
+-"Key" =Word (or person's name)
+-"Value" = Definition (or phone number)
+-Find definition instantly by looking up the word!
+
+Syntax of hashmap:  HashMap<String,Integer> studentscores = new HashMap();
+
+
