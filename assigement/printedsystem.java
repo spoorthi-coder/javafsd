@@ -35,7 +35,7 @@ class ExcelDocument extends Document {
 }
 
 // Main Class
-public class PrintingSystem {
+public class printedsystem {
 
     public static void main(String[] args) {
 

@@ -22,7 +22,7 @@ class WordDocument extends Document {
 }
 
 // Main Execution
-public class Main {
+public class polymorphism1 {
     public static void main(String[] args) {
         // Polymorphism: Declaring them as 'Document', but creating specific child objects
         Document doc1 = new PDFDocument();

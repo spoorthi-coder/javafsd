@@ -1,4 +1,4 @@
-single heritance
+// single heritance
 import java.util.Date;
 
 // Parent Class

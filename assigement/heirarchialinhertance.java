@@ -1,4 +1,4 @@
-heirarchial inhertance
+
 import java.util.Date;
 
 // Parent Class
@@ -93,7 +93,7 @@ class OutPatient extends Patient {
 }
 
 // Main Class
-public class HospitalApp {
+public class heirarchialinhertance {
     public static void main(String[] args) {
 
         System.out.println("----- InPatient Details -----");

@@ -7,7 +7,7 @@ interface Payable {
 
 interface Taxable {
     double calculateTax();
-    void generateTaxvoic();
+    void generateTaxInvoice();
 }
 
 interface Loggable {
@@ -55,7 +55,7 @@ class CreditCardPayment implements Payable, Taxable, Loggable {
     }
 
     @Override
-    public void generateTaxvoic() {
+    public void generateTaxInvoice() {
         System.out.println("Tax Invoice:");
         System.out.println("Transaction: Credit Card");
         System.out.println("Amount: " + amount);
@@ -77,7 +77,7 @@ class CreditCardPayment implements Payable, Taxable, Loggable {
 
     payment.calculateTax();
 
-    payment.generateTaxvoic();
+    payment.generateTaxInvoice();
 
     payment.refundPayment(1000);
 

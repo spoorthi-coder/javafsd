@@ -1,11 +1,9 @@
-import java.util.HashMap;
-
 public class HashMap {
 
     public static void main(String[] args) {
 
         // Create HashMap
-        HashMap<String, Integer> students = new HashMap<>();
+        java.util.HashMap<String, Integer> students = new java.util.HashMap<>();
 
         // put()
         students.put("Spoorthi", 95);
@@ -48,7 +46,7 @@ public class HashMap {
 
         // entrySet()
         System.out.println("\nStudent Details:");
-        for (HashMap.Entry<String, Integer> entry : students.entrySet()) {
+        for (java.util.Map.Entry<String, Integer> entry : students.entrySet()) {
             System.out.println(entry.getKey() + " : " + entry.getValue());
         }
 
@@ -61,16 +59,5 @@ public class HashMap {
 
         // isEmpty() after clear
         System.out.println("Is HashMap Empty? " + students.isEmpty());
-    }
-}
-
-        // Display frequencies
-        System.out.println("\nWord Frequencies:");
-
-        for (String key : map.keySet()) {
-            System.out.println(key + " : " + map.get(key));
-        }
-
-        sc.close();
     }
 }
