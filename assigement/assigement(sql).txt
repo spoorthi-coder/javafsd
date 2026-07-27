@@ -497,3 +497,53 @@ CROSS JOIN BookIssues b;
 SELECT *
 FROM LibraryBooks
 CROSS BookIssues;
+
+25-07
+-- Create a new database
+CREATE DATABASE companydb;
+
+-- Select the database
+USE companydb;
+
+-- Create Employee table
+CREATE TABLE Employee (
+    emp_id INT PRIMARY KEY,
+    emp_name VARCHAR(50),
+    department VARCHAR(50),
+    salary DECIMAL(10,2)
+);
+
+-- Insert 15 records
+INSERT INTO Employee (emp_id, emp_name, department, salary) VALUES
+(101, 'Aarav', 'HR', 45000),
+(102, 'Bhavya', 'HR', 52000),
+(103, 'Charan', 'HR', 48000),
+(104, 'Divya', 'IT', 70000),
+(105, 'Eshwar', 'IT', 85000),
+(106, 'Farah', 'IT', 78000),
+(107, 'Ganesh', 'Finance', 65000),
+(108, 'Harini', 'Finance', 72000),
+(109, 'Ishaan', 'Finance', 68000),
+(110, 'Jyoti', 'Marketing', 55000),
+(111, 'Kiran', 'Marketing', 60000),
+(112, 'Lavanya', 'Marketing', 58000),
+(113, 'Manoj', 'Sales', 50000),
+(114, 'Nisha', 'Sales', 62000),
+(115, 'Omkar', 'Sales', 59000);
+
+-- Display all records
+SELECT * FROM Employee;
+
+-- Find highest salary in each department
+SELECT department, MAX(salary) AS highest_salary
+FROM Employee
+GROUP BY department;
+
+-- Find the employee(s) with the highest salary in each department
+SELECT e.emp_id, e.emp_name, e.department, e.salary
+FROM Employee e
+WHERE e.salary = (
+    SELECT MAX(salary)
+    FROM Employee
+    WHERE department = e.department
+);
